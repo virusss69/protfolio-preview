@@ -1,0 +1,62 @@
+/* ==========================================================================
+   VIRUS PORTFOLIO — DESIGN TOKENS
+   Strict Brand Palette: Dark Cinematic x Creative Editorial
+   ========================================================================== */
+
+:root {
+  /* Core Palette (exact from Master Brief) */
+  --bg-primary: #0b0b0b;
+  --bg-secondary: #171717;
+  --bg-elevated: #1c1c1c;
+  --accent: #ff3434;
+  --accent-dim: rgba(255, 52, 52, 0.14);
+  --accent-line: rgba(255, 52, 52, 0.42);
+  --text-primary: #f2f2f2;
+  --text-secondary: #a0a0a0;
+  --text-muted: #727272;
+
+  /* Structural Hairlines */
+  --border-subtle: rgba(242, 242, 242, 0.09);
+  --border-medium: rgba(242, 242, 242, 0.16);
+  --border-strong: rgba(242, 242, 242, 0.28);
+
+  /* Typography */
+  --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --fs-hero-mark: clamp(5.2rem, 23vw, 22rem);
+  --fs-hero-headline: clamp(2rem, 5.1vw, 4.75rem);
+  --fs-section-title: clamp(2.4rem, 5.6vw, 5.2rem);
+  --fs-project-title: clamp(2.8rem, 7vw, 6.8rem);
+  --fs-card-title: clamp(1.7rem, 2.8vw, 2.75rem);
+  --fs-body: clamp(0.96rem, 1.05vw, 1.08rem);
+  --fs-lead: clamp(1.15rem, 1.6vw, 1.5rem);
+  --fs-meta: 0.72rem;
+
+  /* Spacing & Layout */
+  --container-max: 1400px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-py: clamp(5rem, 10vw, 9.5rem);
+  --nav-height: 76px;
+
+  /* Motion */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sharp: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 220ms;
+  --dur-med: 420ms;
+  --dur-slow: 780ms;
+
+  /* Radii (editorial sharp-minimal) */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* Layers */
+  --z-grain: 5;
+  --z-base: 10;
+  --z-header: 90;
+  --z-progress: 95;
+  --z-drawer: 100;
+  --z-toast: 120;
+}

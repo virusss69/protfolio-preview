@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIRUS — KARIIM HATEM | Video Editor &amp; Motion Graphics Designer</title>
+  <meta name="description" content="Portfolio of KARIIM HATEM (VIRUS) — Video Editor &amp; Motion Graphics Designer. Creative thinking. Thoughtful editing. Stories that connect.">
+  <meta name="theme-color" content="#0B0B0B">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VIRUS — KARIIM HATEM | Video Editor &amp; Motion Graphics Designer">
+  <meta property="og:description" content="I don't just edit videos. I build visual stories. Explore selected work in business talking-head edits, vertical Shorts, motion graphics, and personal storytelling.">
+  <meta property="og:image" content="public/profile.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VIRUS — KARIIM HATEM | Video Editor &amp; Motion Graphics Designer">
+  <meta name="twitter:description" content="Creative thinking. Thoughtful editing. Stories that connect.">
+  <meta name="twitter:image" content="public/profile.png">
+
+  <link rel="icon" type="image/svg+xml" href="public/favicon.svg">
+
+  <!-- Typography: Anton (Display) + Inter (Body) + JetBrains Mono (Meta) + Cairo (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="src/css/tokens.css">
+  <link rel="stylesheet" href="src/css/base.css">
+  <link rel="stylesheet" href="src/css/layout.css">
+  <link rel="stylesheet" href="src/css/home.css">
+
+  <script>document.documentElement.classList.add("js-ready");</script>
+</head>
+<body id="top" data-page="home" data-base-path="">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <!-- ================================================================
+         SECTION 01 — HERO (Cinematic Portrait)
+         ================================================================ -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__ambient" aria-hidden="true"></div>
+
+      <div class="hero__wordmark" id="hero-wordmark" aria-hidden="true">VIRUS</div>
+
+      <div class="hero__portrait-wrap">
+        <div class="hero__portrait-frame hero-portrait-anim" id="hero-portrait-frame">
+          <img
+            src="public/profile.png"
+            alt="Portrait of KARIIM HATEM (VIRUS) wearing black sunglasses and a dark hoodie under dramatic red lighting"
+            width="1071"
+            height="1469"
+            class="hero__portrait"
+            fetchpriority="high"
+            decoding="async"
+          >
+        </div>
+      </div>
+
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero__content">
+          <div class="hero__identity hero-anim" style="--hero-delay: 120ms;">
+            <span class="hero__name">KARIIM HATEM</span>
+            <span class="hero__role">Video Editor &amp; Motion Graphics Designer</span>
+          </div>
+
+          <h1 class="hero__headline hero-anim" style="--hero-delay: 220ms;">
+            <span class="hero__headline-line">I DON'T JUST EDIT VIDEOS<span class="hero__headline-period">.</span></span>
+            <span class="hero__headline-line hero__headline-line--accent">I BUILD VISUAL STORIES<span class="hero__headline-period">.</span></span>
+          </h1>
+
+          <p class="hero__tagline hero-anim" style="--hero-delay: 320ms;">
+            Creative thinking. Thoughtful editing. Stories that connect.
+          </p>
+
+          <div class="hero__actions hero-anim" style="--hero-delay: 420ms;">
+            <a href="#work" class="btn btn--primary">
+              View My Work
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Let's Talk</a>
+          </div>
+        </div>
+
+        <div class="hero__bottom-bar hero-anim" style="--hero-delay: 520ms;">
+          <span>VIRUS &nbsp;&middot;&nbsp; Editing Since 2016</span>
+          <a href="#testimonials" class="hero__scroll">
+            <span class="hero__scroll-line" aria-hidden="true"></span>
+            <span>Scroll</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 02 — TESTIMONIALS
+         ================================================================ -->
+    <section id="testimonials" class="section section-divider testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">01 / Testimonials</span>
+          <div class="section-head__row">
+            <h2 id="testimonials-heading" class="section-head__title">TESTIMONIALS</h2>
+            <p class="section-head__desc">
+              Words from people I've worked with.
+            </p>
+          </div>
+        </header>
+
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 03 — SELECTED WORK
+         ================================================================ -->
+    <section id="work" class="section section-divider" aria-labelledby="work-heading">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">02 / Selected Work</span>
+          <div class="section-head__row">
+            <h2 id="work-heading" class="section-head__title">Selected Work</h2>
+            <p class="section-head__desc">
+              Twelve published YouTube videos across business talking-head content, client collaborations, vertical Shorts, and personal documentary storytelling.
+            </p>
+          </div>
+        </header>
+
+        <div class="work-grid" id="work-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 04 — ABOUT ME
+         ================================================================ -->
+    <section id="about" class="section section-divider" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <aside class="about-aside reveal">
+            <span class="eyebrow">03 / About Me</span>
+            <h2 id="about-heading" class="about-quote">
+              Editing is more than arranging clips<span>.</span>
+            </h2>
+            <div class="about-markers" id="about-markers"></div>
+          </aside>
+
+          <div class="about-copy reveal" id="about-copy" style="--reveal-delay: 100ms;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 05 — EXPERIENCE
+         ================================================================ -->
+    <section id="experience" class="section section-divider" aria-labelledby="experience-heading">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">04 / Experience</span>
+          <div class="section-head__row">
+            <h2 id="experience-heading" class="section-head__title">Experience</h2>
+            <p class="section-head__desc">
+              Creative editing paired with production planning, review, and team coordination.
+            </p>
+          </div>
+        </header>
+
+        <div class="experience-card reveal" style="--reveal-delay: 80ms;">
+          <div class="experience-head">
+            <h3 class="experience-company">Pixels</h3>
+            <span class="experience-progression-tag">Video Editor &rarr; Project Manager</span>
+          </div>
+
+          <div class="timeline" id="experience-timeline"></div>
+
+          <div class="experience-responsibilities">
+            <h4 class="experience-responsibilities__title">Key Responsibilities</h4>
+            <ul class="resp-grid" id="experience-responsibilities"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 06 — EXPERTISE & SKILLS
+         ================================================================ -->
+    <section id="expertise" class="section section-divider" aria-labelledby="expertise-heading">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">05 / Expertise &amp; Skills</span>
+          <div class="section-head__row">
+            <h2 id="expertise-heading" class="section-head__title">Expertise</h2>
+            <p class="section-head__desc">
+              Core creative disciplines and supporting post-production skills developed since 2016.
+            </p>
+          </div>
+        </header>
+
+        <p class="skills-group-label reveal">Core Disciplines</p>
+        <div class="skills-primary-grid" id="skills-primary"></div>
+
+        <p class="skills-group-label skills-group-label--secondary reveal">Additional Skills</p>
+        <ul class="skills-list" id="skills-list"></ul>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 07 — CONTACT
+         ================================================================ -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="eyebrow">06 / Contact</span>
+            <h2 id="contact-heading" class="contact-headline">
+              Have a project in mind?
+              <span class="contact-headline__accent">Let's make something meaningful.</span>
+            </h2>
+            <p class="contact-lead">
+              Open for video editing, motion graphics, business talking-head edits, and storytelling collaborations.
+            </p>
+            <div style="margin-top: 2rem;">
+              <a href="mailto:viirusss69@gmail.com" class="btn btn--primary">
+                Let's Talk
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-list reveal" id="contact-list" style="--reveal-delay: 100ms;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="src/data/projects.js"></script>
+  <script src="src/js/youtube.js"></script>
+  <script src="src/js/components.js"></script>
+  <script src="src/js/motion.js"></script>
+  <script src="src/js/home.js"></script>
+</body>
+</html>
